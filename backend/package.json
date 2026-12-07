@@ -1,0 +1,19 @@
+{
+  "name": "mern-backend",
+  "version": "1.0.0",
+  "description": "Express + MongoDB API for the MERN DevOps practice app",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "mongoose": "^8.8.4",
+    "morgan": "^1.10.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
